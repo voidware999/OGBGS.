@@ -455,98 +455,94 @@ TextButton.MouseButton1Click:Connect(function()
 					game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.PinkSquash.Pink.CFrame
 				end
 			end
-			
+
 			if game.Workspace.Map:FindFirstChild("Painting") then
-				if game.Workspace.Map.Painting.Models[1].Painting.Rotation == Vector3.new(0, 0, 0) then
-				elseif game.Workspace.Map.Painting.Models[1].Painting.Rotation == Vector3.new(0, 90, 0) then
-				elseif game.Workspace.Map.Painting.Models[1].Painting.Rotation == Vector3.new(180, 0, 180) then
-				else
-					game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.Painting.Models[1]:FindFirstChild("Painting").CFrame
-					for i, v in pairs (game.Workspace.Map.Painting.Models[1]:GetDescendants()) do
-						if v.Name == "ClickDetector" then
-							fireclickdetector(v)
-							print("1")
-						end
-					end
-				end
-			
-
-				if game.Workspace.Map.Painting.Models[2].Painting.Rotation ==  Vector3.new(0, 0, 0) then
-				elseif game.Workspace.Map.Painting.Models[2].Painting.Rotation == Vector3.new(0, 90, 0) then
-				elseif game.Workspace.Map.Painting.Models[2].Painting.Rotation == Vector3.new(180, 0, 180) then
-				else
-					game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.Painting.Models[2]:FindFirstChild("Painting").CFrame
-					for i, va in pairs (game.Workspace.Map.Painting.Models[2]:GetDescendants()) do
-						if va.Name == "ClickDetector" then
-							fireclickdetector(va)
-							print("2")
-						end
-					end
-				end
-			
-
-				if game.Workspace.Map.Painting.Models[3].Painting.Rotation ==  Vector3.new(0, 0, 0) then
-				elseif game.Workspace.Map.Painting.Models[3].Painting.Rotation == Vector3.new(0, 90, 0) then
-				elseif game.Workspace.Map.Painting.Models[3].Painting.Rotation == Vector3.new(180, 0, 180) then
-				else
-					game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.Painting.Models[3]:FindFirstChild("Painting").CFrame
-					for i, vb in pairs (game.Workspace.Map.Painting.Models[3]:GetDescendants()) do
-						if vb.Name == "ClickDetector" then
-							fireclickdetector(vb)
-							print("3")
-						end
-					end
-				end
-			
-			
-
-				if game.Workspace.Map.Painting.Models[4].Painting.Rotation ==  Vector3.new(0, 0, 0) then
-				elseif game.Workspace.Map.Painting.Models[4].Painting.Rotation == Vector3.new(0, 90, 0) then
-				elseif game.Workspace.Map.Painting.Models[4].Painting.Rotation == Vector3.new(180, 0, 180) then
-				else
-					game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.Painting.Models[4]:FindFirstChild("Painting").CFrame
-					for i, vd in pairs (game.Workspace.Map.Painting.Models[4]:GetDescendants()) do
-						if vd.Name == "ClickDetector" then
-							fireclickdetector(vd)
-							print("4")
-						end
-					end
-				end
-			
-
-				if game.Workspace.Map.Painting.Models[5].Painting.Rotation ==  Vector3.new(0, 0, 0) then
-				elseif game.Workspace.Map.Painting.Models[5].Painting.Rotation == Vector3.new(0, 90, 0) then
-				elseif game.Workspace.Map.Painting.Models[5].Painting.Rotation == Vector3.new(180, 0, 180) then
+				if game.Workspace.Map.Painting:FindFirstChild("Models") then
+					if game.Workspace.Map.Painting.Models[1].Painting.Rotation == Vector3.new(0, 0, 0) then
+					elseif game.Workspace.Map.Painting.Models[1].Painting.Rotation == Vector3.new(0, 90, 0) then
+					elseif game.Workspace.Map.Painting.Models[1].Painting.Rotation == Vector3.new(180, 0, 180) then
 					else
-					game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.Painting.Models[5]:FindFirstChild("Painting").CFrame
-					for i, ve in pairs (game.Workspace.Map.Painting.Models[5]:GetDescendants()) do
-						if ve.Name == "ClickDetector" then
-							fireclickdetector(ve)
-							print("5")
+						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.Painting.Models[1]:FindFirstChild("Painting").CFrame
+						for i, v in pairs (game.Workspace.Map.Painting.Models[1]:GetDescendants()) do
+							if v.Name == "ClickDetector" then
+								fireclickdetector(v)
+								print("1")
+							end
+						end
+					end
+
+
+
+					if game.Workspace.Map.Painting.Models[2].Painting.Rotation ==  Vector3.new(0, 0, 0) then
+					elseif game.Workspace.Map.Painting.Models[2].Painting.Rotation == Vector3.new(0, 90, 0) then
+					elseif game.Workspace.Map.Painting.Models[2].Painting.Rotation == Vector3.new(180, 0, 180) then
+					else
+						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.Painting.Models[2]:FindFirstChild("Painting").CFrame
+						for i, va in pairs (game.Workspace.Map.Painting.Models[2]:GetDescendants()) do
+							if va.Name == "ClickDetector" then
+								fireclickdetector(va)
+								print("2")
+							end
+						end
+					end
+
+
+					if game.Workspace.Map.Painting.Models[3].Painting.Rotation ==  Vector3.new(0, 0, 0) then
+					elseif game.Workspace.Map.Painting.Models[3].Painting.Rotation == Vector3.new(0, 90, 0) then
+					elseif game.Workspace.Map.Painting.Models[3].Painting.Rotation == Vector3.new(180, 0, 180) then
+					else
+						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.Painting.Models[3]:FindFirstChild("Painting").CFrame
+						for i, vb in pairs (game.Workspace.Map.Painting.Models[3]:GetDescendants()) do
+							if vb.Name == "ClickDetector" then
+								fireclickdetector(vb)
+								print("3")
+							end
+						end
+					end	
+
+
+
+					if game.Workspace.Map.Painting.Models[4].Painting.Rotation ==  Vector3.new(0, 0, 0) then
+					elseif game.Workspace.Map.Painting.Models[4].Painting.Rotation == Vector3.new(0, 90, 0) then
+					elseif game.Workspace.Map.Painting.Models[4].Painting.Rotation == Vector3.new(180, 0, 180) then
+					else
+						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.Painting.Models[4]:FindFirstChild("Painting").CFrame
+						for i, vd in pairs (game.Workspace.Map.Painting.Models[4]:GetDescendants()) do
+							if vd.Name == "ClickDetector" then
+								fireclickdetector(vd)
+								print("4")
+							end
+						end
+					end
+
+
+					if game.Workspace.Map.Painting.Models[5].Painting.Rotation ==  Vector3.new(0, 0, 0) then
+					elseif game.Workspace.Map.Painting.Models[5].Painting.Rotation == Vector3.new(0, 90, 0) then
+					elseif game.Workspace.Map.Painting.Models[5].Painting.Rotation == Vector3.new(180, 0, 180) then
+					else
+						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.Painting.Models[5]:FindFirstChild("Painting").CFrame
+						for i, ve in pairs (game.Workspace.Map.Painting.Models[5]:GetDescendants()) do
+							if ve.Name == "ClickDetector" then
+								fireclickdetector(ve)
+								print("5")
+							end
+						end
+					end
+
+
+					if game.Workspace.Map.Painting.Models[6].Painting.Rotation ==  Vector3.new(0, 0, 0) then
+					elseif game.Workspace.Map.Painting.Models[6].Painting.Rotation == Vector3.new(0, 90, 0) then
+					elseif game.Workspace.Map.Painting.Models[6].Painting.Rotation == Vector3.new(180, 0, 180) then
+					else
+						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.Painting.Models[6]:FindFirstChild("Painting").CFrame
+						for i, vc in pairs (game.Workspace.Map.Painting.Models[6]:GetDescendants()) do
+							if vc.Name == "ClickDetector" then
+								fireclickdetector(vc)
+								print("6")
+							end
 						end
 					end
 				end
-			
-
-				if game.Workspace.Map.Painting.Models[6].Painting.Rotation ==  Vector3.new(0, 0, 0) then
-				elseif game.Workspace.Map.Painting.Models[6].Painting.Rotation == Vector3.new(0, 90, 0) then
-				elseif game.Workspace.Map.Painting.Models[6].Painting.Rotation == Vector3.new(180, 0, 180) then
-				else
-					game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.Painting.Models[6]:FindFirstChild("Painting").CFrame
-					for i, vc in pairs (game.Workspace.Map.Painting.Models[6]:GetDescendants()) do
-						if vc.Name == "ClickDetector" then
-							fireclickdetector(vc)
-							print("6")
-						end
-					end
-				end
-			end
-			
-			if game.Workspace.Map:FindFirstChild("Memory") then
-				firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.Memory.Item.Detect, 0)
-				firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.Memory.Item.Detect, 1)
-
-
 			end
 
 			if game.Workspace.Map:FindFirstChild("Smoke") then
@@ -564,9 +560,24 @@ TextButton.MouseButton1Click:Connect(function()
 			end
 
 			if game.Workspace.Map:FindFirstChild("CheeseAltar") then
-				if game.Workspace.Map.CheeseAltar.Items.Item:FindFirstChild("Child") then
-					firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 0)
-					firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 1)
+				local cheesealtar = game.Workspace.Map.CheeseAltar:FindFirstChild("Items")
+				if cheesealtar.Item:FindFirstChild("Child") then
+					if game:GetService("Players").LocalPlayer.PlayerGui.GameUI.InGameDisplay:FindFirstChild("BearNote").Visible == false then
+						if game.Workspace.Map:FindFirstChild("Memory") then
+
+							if game.Players.LocalPlayer.PlayerGui.GameUI.InGameDisplay.Timer.HolderFrame.PuzzleCount.Text == "Puzzles: 3/4" then
+							else
+								firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 0)
+								firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 1)
+							end
+						elseif game.Players.LocalPlayer.PlayerGui.GameUI.InGameDisplay.Timer.HolderFrame.PuzzleCount.Text == "Puzzles: 4/4" then
+
+						else
+							firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 0)
+							firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 1)
+						end 
+					end
+
 					if game.Workspace.Map.CheeseAltar.Base.Item:FindFirstChild("Arm") then
 					else
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.CheeseAltar.Base.Decor.Detective.Head.CFrame
@@ -574,13 +585,42 @@ TextButton.MouseButton1Click:Connect(function()
 					end
 
 				elseif game.Workspace.Map.CheeseAltar.Base:FindFirstChild("Plate") then
-					firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 0)
-					firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 1)
+					if game:GetService("Players").LocalPlayer.PlayerGui.GameUI.InGameDisplay:FindFirstChild("BearNote").Visible == false then
+						if game.Workspace.Map:FindFirstChild("Memory") then
+
+							if game.Players.LocalPlayer.PlayerGui.GameUI.InGameDisplay.Timer.HolderFrame.PuzzleCount.Text == "Puzzles: 3/4" then
+							else
+								firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 0)
+								firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 1)
+							end
+						elseif game.Players.LocalPlayer.PlayerGui.GameUI.InGameDisplay.Timer.HolderFrame.PuzzleCount.Text == "Puzzles: 4/4" then
+
+						else
+							firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 0)
+							firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 1)
+						end 
+
+					end
+
 					game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.CheeseAltar.Base.Decor.Plate.Part.CFrame
 				elseif game.Workspace.Map.CheeseAltar.Items.Item:FindFirstChild("Hotdog") then
+					if game:GetService("Players").LocalPlayer.PlayerGui.GameUI.InGameDisplay:FindFirstChild("BearNote").Visible == false then
+						if game.Workspace.Map:FindFirstChild("Memory") then
 
-					firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 0)
-					firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 1)
+							if game.Players.LocalPlayer.PlayerGui.GameUI.InGameDisplay.Timer.HolderFrame.PuzzleCount.Text == "Puzzles: 3/4" then
+							else
+								firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 0)
+								firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 1)
+							end
+						elseif game.Players.LocalPlayer.PlayerGui.GameUI.InGameDisplay.Timer.HolderFrame.PuzzleCount.Text == "Puzzles: 4/4" then
+
+						else
+							firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 0)
+							firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 1)
+						end 
+
+					end
+
 					if game.Workspace.Map.CheeseAltar.Base:FindFirstChild("Block") then
 
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.CheeseAltar.Base.Block.CFrame * CFrame.Angles(0, math.rad(180), 0)
@@ -588,13 +628,29 @@ TextButton.MouseButton1Click:Connect(function()
 					end
 				elseif game.Workspace.Map.CheeseAltar.Base:FindFirstChild("Item").Transparency == 0 then
 				else
-					firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 0)
-					firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 1)
+					if game:GetService("Players").LocalPlayer.PlayerGui.GameUI.InGameDisplay:FindFirstChild("BearNote").Visible == false then
+						if game.Workspace.Map:FindFirstChild("Memory") then
+
+							if game.Players.LocalPlayer.PlayerGui.GameUI.InGameDisplay.Timer.HolderFrame.PuzzleCount.Text == "Puzzles: 3/4" then
+							else
+								firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 0)
+								firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 1)
+							end
+						elseif game.Players.LocalPlayer.PlayerGui.GameUI.InGameDisplay.Timer.HolderFrame.PuzzleCount.Text == "Puzzles: 4/4" then
+
+						else
+							firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 0)
+							firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, game.Workspace.Map.CheeseAltar.Items.Item.Detect, 1)
+						end 
+
+					end
+
 					game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.CheeseAltar.Base.Item.CFrame - Vector3.new(0, 3, 0)
 					game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.Map.CheeseAltar.Base.Item.CFrame
 				end
 
 			end
+
 			if game.Workspace.Map:FindFirstChild("ColorCode") then
 				if game.Workspace.Map.ColorCode.Base.Buttons[1].Note.Label.Text == game.Workspace.Map.ColorCode.CodePositions.Clue.Note.Frame[1].Text then
 					if game.Workspace.Map.ColorCode.Base.Buttons[2].Note.Label.Text == game.Workspace.Map.ColorCode.CodePositions.Clue.Note.Frame[2].Text then
@@ -634,109 +690,80 @@ TextButton.MouseButton1Click:Connect(function()
 				if table0[1] then
 					for _, item2 in ipairs(table0[1].Wires:GetChildren("Part")) do
 						if item2.Name == "Part" then
-
 							table.insert(table1, item2)
 						end
-						local item22 = item2.Parent:WaitForChild("Part", 1)
 					end
 				end
 				local table2 = {}
 				if table0[2] then
 					for _, item3 in ipairs(table0[2].Wires:GetChildren("Part")) do
 						if item3.Name == "Part" then
-
 							table.insert(table2, item3)
 						end
-						local item33 = item3.Parent:WaitForChild("Part", 1)
 					end
 				end
 				if table0[1] then
-					if table1[1] then
+					if game.Workspace.Map.Wire:FindFirstChild("Wires") then
 					if table1[1]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[1].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table1[1].ClickDetector)
 					end
-					end
-					if table1[2] then
 					if table1[2]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[2].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table1[2].ClickDetector)
 					end
-					end
-					if table1[3] then
 					if table1[3]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[3].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table1[3].ClickDetector)
 					end
-					end
-					if table1[4] then
 					if table1[4]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[4].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table1[4].ClickDetector)
 					end
-					end
-					if table1[5] then
-					
 					if table1[5]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[5].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table1[5].ClickDetector)
 					end
-					end
-					if table1[6] then
 					if table1[6]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[6].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table1[6].ClickDetector)
 					end
-					end
-					if table1[7] then
 					if table1[7]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[7].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table1[7].ClickDetector)
 					end
-					end
-					if table1[8] then
 					if table1[8]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[8].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table1[8].ClickDetector)
 					end
-					end
-					if table1[9] then
 					if table1[9]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[9].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table1[9].ClickDetector)
 					end
-					end
-					if table1[10] then
 					if table1[10]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[10].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table1[10].ClickDetector)
 					end
-					end
-					if table1[11] then
 					if table1[11]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[11].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table1[11].ClickDetector)
 					end
-					end
-					if table1[12] then
 					if table1[12]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[12].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table1[12].ClickDetector)
 					end
-					end
-					if table1[13] then
 					if table1[13]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[13].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
@@ -749,91 +776,68 @@ TextButton.MouseButton1Click:Connect(function()
 
 
 				if table0[2] then
-					if table2[1] then
+					if game.Workspace.Map.Wire:FindFirstChild("Wires") then
+
 					if table2[1]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[1].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table2[1].ClickDetector)
 					end
-					end
-					if table2[2] then
 					if table2[2]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[2].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table2[2].ClickDetector)
 					end
-					end
-					if table2[3] then
 					if table2[3]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[3].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table2[3].ClickDetector)
 					end
-					end
-					if table2[4] then
 					if table2[4]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[4].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table2[4].ClickDetector)
 					end
-					end
-					if table2[5] then
 					if table2[5]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[5].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table2[5].ClickDetector)
 					end
-					end
-					if table2[6] then
 					if table2[6]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[6].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table2[6].ClickDetector)
 					end
-					end
-					if table2[7] then
 					if table2[7]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[7].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table2[7].ClickDetector)
 					end
-					end
-					if table2[8] then
 					if table2[8]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[8].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table2[8].ClickDetector)
 					end
-					end
-					if table2[9] then
 					if table2[9]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[9].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table2[9].ClickDetector)
 					end
-					end
-					if table2[10] then
 					if table2[10]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[10].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table2[10].ClickDetector)
 					end
-					end
-					if table2[11] then
 					if table2[11]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[11].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table2[11].ClickDetector)
 					end
-					end
-					if table2[12] then
 					if table2[12]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[12].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
 						fireclickdetector(table2[12].ClickDetector)
 					end
-					end
-					if table2[13] then
 					if table2[13]:FindFirstChild("ClickDetector") then
 						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[13].CFrame
 						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
@@ -875,7 +879,7 @@ TextLabel_2.BorderSizePixel = 0
 TextLabel_2.Position = UDim2.new(0.209656581, 0, 0.75, 0)
 TextLabel_2.Size = UDim2.new(0, 137, 0, 14)
 TextLabel_2.Font = Enum.Font.SourceSans
-TextLabel_2.Text = "* TP to lobby after puzzles are done"
+TextLabel_2.Text = "* Reset after puzzles are done"
 TextLabel_2.TextColor3 = Color3.fromRGB(17, 0, 255)
 TextLabel_2.TextSize = 14.000
 ScreenGui.ResetOnSpawn = false
@@ -894,13 +898,19 @@ TextButton2.MouseButton1Click:Connect(function()
 				if game.Workspace.Map:FindFirstChild("Memory") then
 					if game:GetService("Players").LocalPlayer.PlayerGui.GameUI.InGameDisplay.Timer.HolderFrame:FindFirstChild("PuzzleCount").Visible == true then
 						if game.Players.LocalPlayer.PlayerGui.GameUI.InGameDisplay.Timer.HolderFrame.PuzzleCount.Text == "Puzzles: 3/4" then
-							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = CFrame.new(96.403, 4.794, -20)
+							local player = game.Players.LocalPlayer.Name
+							local player2 = game.Workspace:WaitForChild(player, 1)
+							local humanoid = game.Workspace[player]:WaitForChild("Humanoid", 1)
+							humanoid.Health = 0
 						end
 					end
 
 				elseif game:GetService("Players").LocalPlayer.PlayerGui.GameUI.InGameDisplay.Timer.HolderFrame:FindFirstChild("PuzzleCount").Visible == true then
 					if game.Players.LocalPlayer.PlayerGui.GameUI.InGameDisplay.Timer.HolderFrame.PuzzleCount.Text == "Puzzles: 4/4" then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = CFrame.new(96.403, 4.794, -20)
+						local player = game.Players.LocalPlayer.Name
+						local player2 = game.Workspace:WaitForChild(player, 1)
+						local humanoid = game.Workspace[player]:WaitForChild("Humanoid", 1)
+						humanoid.Health = 0
 					end
 				end 
 			end
@@ -1011,39 +1021,39 @@ spawn(function()
 	end
 end)
 spawn(function() 
-while true do
+	while true do
 
-	task.wait(.5)
-	c2.TextColor3 = green
-	task.wait(.5)
-	c2.TextColor3 = blue
-	task.wait(.5)
-	c2.TextColor3 = blue2
-	task.wait(.5)
-	c2.TextColor3 = purple
-	task.wait(.5)
-	c2.TextColor3 = pink
-	task.wait(.5)
+		task.wait(.5)
+		c2.TextColor3 = green
+		task.wait(.5)
+		c2.TextColor3 = blue
+		task.wait(.5)
+		c2.TextColor3 = blue2
+		task.wait(.5)
+		c2.TextColor3 = purple
+		task.wait(.5)
+		c2.TextColor3 = pink
+		task.wait(.5)
 		c2.TextColor3 = red
 		task.wait(.5)
 		c2.TextColor3 = orange
 		task.wait(.5)
 		c2.TextColor3 = yellow
 
-end
+	end
 end)
 spawn(function() 
-while true do
+	while true do
 
-	task.wait(.5)
-	o2.TextColor3 = blue
-	task.wait(.5)
-	o2.TextColor3 = blue2
-	task.wait(.5)
-	o2.TextColor3 = purple
-	task.wait(.5)
-	o2.TextColor3 = pink
-	task.wait(.5)
+		task.wait(.5)
+		o2.TextColor3 = blue
+		task.wait(.5)
+		o2.TextColor3 = blue2
+		task.wait(.5)
+		o2.TextColor3 = purple
+		task.wait(.5)
+		o2.TextColor3 = pink
+		task.wait(.5)
 		o2.TextColor3 = red
 		task.wait(.5)
 		o2.TextColor3 = orange
@@ -1052,18 +1062,18 @@ while true do
 		task.wait(.5)
 		o2.TextColor3 = green
 
-end
+	end
 end)
 spawn(function() 
-while true do
+	while true do
 
-	task.wait(.5)
-	l.TextColor3 = blue2
-	task.wait(.5)
-	l.TextColor3 = purple
-	task.wait(.5)
-	l.TextColor3 = pink
-	task.wait(.5)
+		task.wait(.5)
+		l.TextColor3 = blue2
+		task.wait(.5)
+		l.TextColor3 = purple
+		task.wait(.5)
+		l.TextColor3 = pink
+		task.wait(.5)
 		l.TextColor3 = red
 		task.wait(.5)
 		l.TextColor3 = orange
@@ -1074,16 +1084,16 @@ while true do
 		task.wait(.5)
 		l.TextColor3 = blue
 
-end
+	end
 end)
 spawn(function() 
-while true do
+	while true do
 
-	task.wait(.5)
-	a.TextColor3 = purple
-	task.wait(.5)
-	a.TextColor3 = pink
-	task.wait(.5)
+		task.wait(.5)
+		a.TextColor3 = purple
+		task.wait(.5)
+		a.TextColor3 = pink
+		task.wait(.5)
 		a.TextColor3 = red
 		task.wait(.5)
 		a.TextColor3 = orange
@@ -1095,14 +1105,14 @@ while true do
 		a.TextColor3 = blue
 		task.wait(.5)
 		a.TextColor3 = blue2
-end
+	end
 end)
 spawn(function() 
-while true do
-	
-	task.wait(.5)
-	t.TextColor3 = pink
-	task.wait(.5)
+	while true do
+
+		task.wait(.5)
+		t.TextColor3 = pink
+		task.wait(.5)
 		t.TextColor3 = red
 		task.wait(.5)
 		t.TextColor3 = orange
@@ -1117,107 +1127,107 @@ while true do
 		task.wait(.5)
 		t.TextColor3 = purple
 
-end
+	end
 end)
 spawn(function() 
-while true do
-	e.TextColor3 = red
-	task.wait(.5)
-	e.TextColor3 = orange
-	task.wait(.5)
-	e.TextColor3 = yellow
-	task.wait(.5)
-	e.TextColor3 = green
-	task.wait(.5)
-	e.TextColor3 = blue
-	task.wait(.5)
-	e.TextColor3 = blue2
-	task.wait(.5)
-	e.TextColor3 = purple
-	task.wait(.5)
-	e.TextColor3 = pink
-	task.wait(.5)
+	while true do
+		e.TextColor3 = red
+		task.wait(.5)
+		e.TextColor3 = orange
+		task.wait(.5)
+		e.TextColor3 = yellow
+		task.wait(.5)
+		e.TextColor3 = green
+		task.wait(.5)
+		e.TextColor3 = blue
+		task.wait(.5)
+		e.TextColor3 = blue2
+		task.wait(.5)
+		e.TextColor3 = purple
+		task.wait(.5)
+		e.TextColor3 = pink
+		task.wait(.5)
 
-end
+	end
 end)
 spawn(function() 
-while true do
-	
-	task.wait(.5)
-	c3.TextColor3 = orange
-	task.wait(.5)
-	c3.TextColor3 = yellow
-	task.wait(.5)
-	c3.TextColor3 = green
-	task.wait(.5)
-	c3.TextColor3 = blue
-	task.wait(.5)
-	c3.TextColor3 = blue2
-	task.wait(.5)
-	c3.TextColor3 = purple
-	task.wait(.5)
-	c3.TextColor3 = pink
-	task.wait(.5)
+	while true do
+
+		task.wait(.5)
+		c3.TextColor3 = orange
+		task.wait(.5)
+		c3.TextColor3 = yellow
+		task.wait(.5)
+		c3.TextColor3 = green
+		task.wait(.5)
+		c3.TextColor3 = blue
+		task.wait(.5)
+		c3.TextColor3 = blue2
+		task.wait(.5)
+		c3.TextColor3 = purple
+		task.wait(.5)
+		c3.TextColor3 = pink
+		task.wait(.5)
 		c3.TextColor3 = red
 
-end
+	end
 end)
 spawn(function() 
-while true do
+	while true do
 
-	task.wait(.5)
-	h2.TextColor3 = yellow
-	task.wait(.5)
-	h2.TextColor3 = green
-	task.wait(.5)
-	h2.TextColor3 = blue
-	task.wait(.5)
-	h2.TextColor3 = blue2
-	task.wait(.5)
-	h2.TextColor3 = purple
-	task.wait(.5)
-	h2.TextColor3 = pink
-	task.wait(.5)
+		task.wait(.5)
+		h2.TextColor3 = yellow
+		task.wait(.5)
+		h2.TextColor3 = green
+		task.wait(.5)
+		h2.TextColor3 = blue
+		task.wait(.5)
+		h2.TextColor3 = blue2
+		task.wait(.5)
+		h2.TextColor3 = purple
+		task.wait(.5)
+		h2.TextColor3 = pink
+		task.wait(.5)
 		h2.TextColor3 = red
 		task.wait(.5)
 		h2.TextColor3 = orange
 
-end
+	end
 end)
 spawn(function() 
-while true do
-	
-	task.wait(.5)
-	i.TextColor3 = green
-	task.wait(.5)
-	i.TextColor3 = blue
-	task.wait(.5)
-	i.TextColor3 = blue2
-	task.wait(.5)
-	i.TextColor3 = purple
-	task.wait(.5)
-	i.TextColor3 = pink
-	task.wait(.5)
+	while true do
+
+		task.wait(.5)
+		i.TextColor3 = green
+		task.wait(.5)
+		i.TextColor3 = blue
+		task.wait(.5)
+		i.TextColor3 = blue2
+		task.wait(.5)
+		i.TextColor3 = purple
+		task.wait(.5)
+		i.TextColor3 = pink
+		task.wait(.5)
 		i.TextColor3 = red
 		task.wait(.5)
 		i.TextColor3 = orange
 		task.wait(.5)
 		i.TextColor3 = yellow
 
-end
+	end
 end)
 spawn(function() 
-while true do
-	
-	task.wait(.5)
-	c4.TextColor3 = blue
-	task.wait(.5)
-	c4.TextColor3 = blue2
-	task.wait(.5)
-	c4.TextColor3 = purple
-	task.wait(.5)
-	c4.TextColor3 = pink
-	task.wait(.5)
+	while true do
+
+		task.wait(.5)
+		c4.TextColor3 = blue
+		task.wait(.5)
+		c4.TextColor3 = blue2
+		task.wait(.5)
+		c4.TextColor3 = purple
+		task.wait(.5)
+		c4.TextColor3 = pink
+		task.wait(.5)
 		c4.TextColor3 = red
 		task.wait(.5)
 		c4.TextColor3 = orange
@@ -1226,18 +1236,18 @@ while true do
 		task.wait(.5)
 		c4.TextColor3 = green
 
-end
+	end
 end)
 spawn(function() 
-while true do
-	
-	task.wait(.5)
-	k.TextColor3 = blue2
-	task.wait(.5)
-	k.TextColor3 = purple
-	task.wait(.5)
-	k.TextColor3 = pink
-	task.wait(.5)
+	while true do
+
+		task.wait(.5)
+		k.TextColor3 = blue2
+		task.wait(.5)
+		k.TextColor3 = purple
+		task.wait(.5)
+		k.TextColor3 = pink
+		task.wait(.5)
 		k.TextColor3 = red
 		task.wait(.5)
 		k.TextColor3 = orange
@@ -1248,16 +1258,16 @@ while true do
 		task.wait(.5)
 		k.TextColor3 = blue
 
-end
+	end
 end)
 spawn(function() 
-while true do
-	
-	task.wait(.5)
-	e2.TextColor3 = purple
-	task.wait(.5)
-	e2.TextColor3 = pink
-	task.wait(.5)
+	while true do
+
+		task.wait(.5)
+		e2.TextColor3 = purple
+		task.wait(.5)
+		e2.TextColor3 = pink
+		task.wait(.5)
 		e2.TextColor3 = red
 		task.wait(.5)
 		e2.TextColor3 = orange
@@ -1270,14 +1280,14 @@ while true do
 		task.wait(.5)
 		e2.TextColor3 = blue2
 
-end
+	end
 end)
 spawn(function() 
-while true do
-	
-	task.wait(.5)
-	n.TextColor3 = pink
-	task.wait(.5)
+	while true do
+
+		task.wait(.5)
+		n.TextColor3 = pink
+		task.wait(.5)
 		n.TextColor3 = red
 		task.wait(.5)
 		n.TextColor3 = orange
@@ -1292,107 +1302,107 @@ while true do
 		task.wait(.5)
 		n.TextColor3 = purple
 
-end
+	end
 end)
 spawn(function() 
-while true do
-	r.TextColor3 = red
-	task.wait(.5)
-	r.TextColor3 = orange
-	task.wait(.5)
-	r.TextColor3 = yellow
-	task.wait(.5)
-	r.TextColor3 = green
-	task.wait(.5)
-	r.TextColor3 = blue
-	task.wait(.5)
-	r.TextColor3 = blue2
-	task.wait(.5)
-	r.TextColor3 = purple
-	task.wait(.5)
-	r.TextColor3 = pink
-	task.wait(.5)
+	while true do
+		r.TextColor3 = red
+		task.wait(.5)
+		r.TextColor3 = orange
+		task.wait(.5)
+		r.TextColor3 = yellow
+		task.wait(.5)
+		r.TextColor3 = green
+		task.wait(.5)
+		r.TextColor3 = blue
+		task.wait(.5)
+		r.TextColor3 = blue2
+		task.wait(.5)
+		r.TextColor3 = purple
+		task.wait(.5)
+		r.TextColor3 = pink
+		task.wait(.5)
 
-end
+	end
 end)
 spawn(function() 
-while true do
-	
-	task.wait(.5)
-	o3.TextColor3 = orange
-	task.wait(.5)
-	o3.TextColor3 = yellow
-	task.wait(.5)
-	o3.TextColor3 = green
-	task.wait(.5)
-	o3.TextColor3 = blue
-	task.wait(.5)
-	o3.TextColor3 = blue2
-	task.wait(.5)
-	o3.TextColor3 = purple
-	task.wait(.5)
-	o3.TextColor3 = pink
-	task.wait(.5)
+	while true do
+
+		task.wait(.5)
+		o3.TextColor3 = orange
+		task.wait(.5)
+		o3.TextColor3 = yellow
+		task.wait(.5)
+		o3.TextColor3 = green
+		task.wait(.5)
+		o3.TextColor3 = blue
+		task.wait(.5)
+		o3.TextColor3 = blue2
+		task.wait(.5)
+		o3.TextColor3 = purple
+		task.wait(.5)
+		o3.TextColor3 = pink
+		task.wait(.5)
 		o3.TextColor3 = red
 
-end
+	end
 end)
 spawn(function() 
-while true do
+	while true do
 
-	task.wait(.5)
-	c5.TextColor3 = yellow
-	task.wait(.5)
-	c5.TextColor3 = green
-	task.wait(.5)
-	c5.TextColor3 = blue
-	task.wait(.5)
-	c5.TextColor3 = blue2
-	task.wait(.5)
-	c5.TextColor3 = purple
-	task.wait(.5)
-	c5.TextColor3 = pink
-	task.wait(.5)
+		task.wait(.5)
+		c5.TextColor3 = yellow
+		task.wait(.5)
+		c5.TextColor3 = green
+		task.wait(.5)
+		c5.TextColor3 = blue
+		task.wait(.5)
+		c5.TextColor3 = blue2
+		task.wait(.5)
+		c5.TextColor3 = purple
+		task.wait(.5)
+		c5.TextColor3 = pink
+		task.wait(.5)
 		c5.TextColor3 = red
 		task.wait(.5)
 		c5.TextColor3 = orange
 
-end
+	end
 end)
 spawn(function() 
-while true do
-	
-	task.wait(.5)
-	k2.TextColor3 = green
-	task.wait(.5)
-	k2.TextColor3 = blue
-	task.wait(.5)
-	k2.TextColor3 = blue2
-	task.wait(.5)
-	k2.TextColor3 = purple
-	task.wait(.5)
-	k2.TextColor3 = pink
-	task.wait(.5)
+	while true do
+
+		task.wait(.5)
+		k2.TextColor3 = green
+		task.wait(.5)
+		k2.TextColor3 = blue
+		task.wait(.5)
+		k2.TextColor3 = blue2
+		task.wait(.5)
+		k2.TextColor3 = purple
+		task.wait(.5)
+		k2.TextColor3 = pink
+		task.wait(.5)
 		k2.TextColor3 = red
 		task.wait(.5)
 		k2.TextColor3 = orange
 		task.wait(.5)
 		k2.TextColor3 = yellow
 
-end
+	end
 end)
 spawn(function() 
-while true do
-	
-	task.wait(.5)
-	_.TextColor3 = blue
-	task.wait(.5)
-	_.TextColor3 = blue2
-	task.wait(.5)
-	_.TextColor3 = purple
-	task.wait(.5)
-	_.TextColor3 = pink
-	task.wait(.5)
+	while true do
+
+		task.wait(.5)
+		_.TextColor3 = blue
+		task.wait(.5)
+		_.TextColor3 = blue2
+		task.wait(.5)
+		_.TextColor3 = purple
+		task.wait(.5)
+		_.TextColor3 = pink
+		task.wait(.5)
 		_.TextColor3 = red
 		task.wait(.5)
 		_.TextColor3 = orange
@@ -1401,5 +1411,5 @@ while true do
 		task.wait(.5)
 		_.TextColor3 = green
 
-end
+	end
 end)
