@@ -44,7 +44,10 @@ Frame.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
 Frame.BorderColor3 = Color3.fromRGB(0, 0, 0)
 Frame.BorderSizePixel = 0
 Frame.Position = UDim2.new(0.371022344, 0, 0.240857497, 0)
-Frame.Size = UDim2.new(0, 300, 0, 144)
+Frame.Size = UDim2.new(0, 300, 0, 157)
+
+
+
 
 TextButton.Parent = Frame
 TextButton.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
@@ -704,71 +707,71 @@ TextButton.MouseButton1Click:Connect(function()
 				end
 				if table0[1] then
 					if game.Workspace.Map.Wire:FindFirstChild("Wires") then
-					if table1[1]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[1].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table1[1].ClickDetector)
-					end
-					if table1[2]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[2].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table1[2].ClickDetector)
-					end
-					if table1[3]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[3].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table1[3].ClickDetector)
-					end
-					if table1[4]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[4].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table1[4].ClickDetector)
-					end
-					if table1[5]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[5].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table1[5].ClickDetector)
-					end
-					if table1[6]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[6].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table1[6].ClickDetector)
-					end
-					if table1[7]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[7].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table1[7].ClickDetector)
-					end
-					if table1[8]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[8].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table1[8].ClickDetector)
-					end
-					if table1[9]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[9].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table1[9].ClickDetector)
-					end
-					if table1[10]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[10].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table1[10].ClickDetector)
-					end
-					if table1[11]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[11].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table1[11].ClickDetector)
-					end
-					if table1[12]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[12].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table1[12].ClickDetector)
-					end
-					if table1[13]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[13].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table1[13].ClickDetector)
-					end
+						if table1[1]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[1].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table1[1].ClickDetector)
+						end
+						if table1[2]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[2].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table1[2].ClickDetector)
+						end
+						if table1[3]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[3].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table1[3].ClickDetector)
+						end
+						if table1[4]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[4].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table1[4].ClickDetector)
+						end
+						if table1[5]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[5].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table1[5].ClickDetector)
+						end
+						if table1[6]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[6].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table1[6].ClickDetector)
+						end
+						if table1[7]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[7].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table1[7].ClickDetector)
+						end
+						if table1[8]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[8].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table1[8].ClickDetector)
+						end
+						if table1[9]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[9].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table1[9].ClickDetector)
+						end
+						if table1[10]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[10].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table1[10].ClickDetector)
+						end
+						if table1[11]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[11].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table1[11].ClickDetector)
+						end
+						if table1[12]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[12].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table1[12].ClickDetector)
+						end
+						if table1[13]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table1[13].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table1[13].ClickDetector)
+						end
 					end
 				end
 
@@ -778,71 +781,71 @@ TextButton.MouseButton1Click:Connect(function()
 				if table0[2] then
 					if game.Workspace.Map.Wire:FindFirstChild("Wires") then
 
-					if table2[1]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[1].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table2[1].ClickDetector)
-					end
-					if table2[2]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[2].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table2[2].ClickDetector)
-					end
-					if table2[3]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[3].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table2[3].ClickDetector)
-					end
-					if table2[4]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[4].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table2[4].ClickDetector)
-					end
-					if table2[5]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[5].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table2[5].ClickDetector)
-					end
-					if table2[6]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[6].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table2[6].ClickDetector)
-					end
-					if table2[7]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[7].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table2[7].ClickDetector)
-					end
-					if table2[8]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[8].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table2[8].ClickDetector)
-					end
-					if table2[9]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[9].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table2[9].ClickDetector)
-					end
-					if table2[10]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[10].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table2[10].ClickDetector)
-					end
-					if table2[11]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[11].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table2[11].ClickDetector)
-					end
-					if table2[12]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[12].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table2[12].ClickDetector)
-					end
-					if table2[13]:FindFirstChild("ClickDetector") then
-						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[13].CFrame
-						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
-						fireclickdetector(table2[13].ClickDetector)
-					end
+						if table2[1]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[1].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table2[1].ClickDetector)
+						end
+						if table2[2]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[2].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table2[2].ClickDetector)
+						end
+						if table2[3]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[3].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table2[3].ClickDetector)
+						end
+						if table2[4]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[4].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table2[4].ClickDetector)
+						end
+						if table2[5]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[5].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table2[5].ClickDetector)
+						end
+						if table2[6]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[6].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table2[6].ClickDetector)
+						end
+						if table2[7]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[7].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table2[7].ClickDetector)
+						end
+						if table2[8]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[8].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table2[8].ClickDetector)
+						end
+						if table2[9]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[9].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table2[9].ClickDetector)
+						end
+						if table2[10]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[10].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table2[10].ClickDetector)
+						end
+						if table2[11]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[11].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table2[11].ClickDetector)
+						end
+						if table2[12]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[12].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table2[12].ClickDetector)
+						end
+						if table2[13]:FindFirstChild("ClickDetector") then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = table2[13].CFrame
+							game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(game.Players.LocalPlayer.Character.HumanoidRootPart.Position) * CFrame.Angles(math.rad(180), math.rad(90), math.rad(180))
+							fireclickdetector(table2[13].ClickDetector)
+						end
 					end
 				end
 			end
@@ -856,17 +859,20 @@ TextButton.MouseButton1Click:Connect(function()
 end)
 Instance.new("UIDragDetector").Parent = Frame
 local toggle2 = false
-
+local toggle3 = false
 local TextButton2 = Instance.new("TextButton")
 local TextLabel_2 = Instance.new("TextLabel")
+
+local TextButton3 = Instance.new("TextButton")
+local TextLabel_3 = Instance.new("TextLabel")
 
 TextButton2.Name = "TextButton2"
 TextButton2.Parent = Frame
 TextButton2.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
 TextButton2.BorderColor3 = Color3.fromRGB(0, 0, 0)
 TextButton2.BorderSizePixel = 0
-TextButton2.Position = UDim2.new(0.043333333, 0, 0.729166687, 0)
-TextButton2.Size = UDim2.new(0, 23, 0, 20)
+TextButton2.Position = UDim2.new(0.082473956, 0, 0.707315803, 0)
+TextButton2.Size = UDim2.new(0, 10, 0, 20)
 TextButton2.Font = Enum.Font.SourceSans
 TextButton2.Text = ""
 TextButton2.TextColor3 = Color3.fromRGB(0, 0, 0)
@@ -882,11 +888,38 @@ TextLabel_2.Font = Enum.Font.SourceSans
 TextLabel_2.Text = "* Reset after puzzles are done"
 TextLabel_2.TextColor3 = Color3.fromRGB(17, 0, 255)
 TextLabel_2.TextSize = 14.000
-ScreenGui.ResetOnSpawn = false
+
+
+TextButton3.Name = "TextButton3"
+TextButton3.Parent = Frame
+TextButton3.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+TextButton3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton3.BorderSizePixel = 0
+TextButton3.Position = UDim2.new(0.082473956, 0, 0.879069924, 0)
+TextButton3.Size = UDim2.new(0, 10, 0, 18)
+TextButton3.Font = Enum.Font.SourceSans
+TextButton3.Text = ""
+TextButton3.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton3.TextSize = 14.000
+
+TextLabel_3.Parent = Frame
+TextLabel_3.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_3.BorderSizePixel = 0
+TextLabel_3.Position = UDim2.new(0.186323239, 0, 0.877388537, 0)
+TextLabel_3.Size = UDim2.new(0, 137, 0, 14)
+TextLabel_3.Font = Enum.Font.SourceSans
+TextLabel_3.Text = "* TP to lobby after puzzles are done"
+TextLabel_3.TextColor3 = Color3.fromRGB(17, 0, 255)
+TextLabel_3.TextSize = 14.000
 
 TextButton2.MouseButton1Click:Connect(function()
 	if toggle2 == false then
 		toggle2 = true
+		if toggle3 == true then
+			toggle3 = false
+			TextButton3.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+		end
 		TextButton2.BackgroundColor3 = Color3.fromRGB(0, 255, 0)
 	elseif toggle2 == true then
 		toggle2 = false
@@ -919,12 +952,49 @@ TextButton2.MouseButton1Click:Connect(function()
 	end
 end)
 
+
+
+
+
+TextButton3.MouseButton1Click:Connect(function()
+	if toggle3 == false then
+		toggle3 = true
+		if toggle2 == true then
+			toggle2 = false
+			TextButton2.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+		end
+		TextButton3.BackgroundColor3 = Color3.fromRGB(0, 255, 0)
+	elseif toggle3 == true then
+		toggle3 = false
+		TextButton3.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+	end
+	while toggle3 == true do
+		if game.Workspace:FindFirstChild("Map") then
+			if game:GetService("Players").LocalPlayer.PlayerGui.GameUI.InGameDisplay:FindFirstChild("BearNote").Visible == false then
+				if game.Workspace.Map:FindFirstChild("Memory") then
+					if game:GetService("Players").LocalPlayer.PlayerGui.GameUI.InGameDisplay.Timer.HolderFrame:FindFirstChild("PuzzleCount").Visible == true then
+						if game.Players.LocalPlayer.PlayerGui.GameUI.InGameDisplay.Timer.HolderFrame.PuzzleCount.Text == "Puzzles: 3/4" then
+							game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = CFrame.new(96.403, 4.794, -20)
+						end
+					end
+
+				elseif game:GetService("Players").LocalPlayer.PlayerGui.GameUI.InGameDisplay.Timer.HolderFrame:FindFirstChild("PuzzleCount").Visible == true then
+					if game.Players.LocalPlayer.PlayerGui.GameUI.InGameDisplay.Timer.HolderFrame.PuzzleCount.Text == "Puzzles: 4/4" then
+						game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 1).CFrame = CFrame.new(96.403, 4.794, -20)
+					end
+				end 
+			end
+		end
+		task.wait(.1)
+	end
+end)
+
 close.MouseButton1Click:Connect(function()
 	ScreenGui:Destroy()
 	toggle = false
 	toggle2 = false
+	toggle3 = false
 end)
-
 
 
 
@@ -1344,7 +1414,7 @@ spawn(function()
 		o3.TextColor3 = pink
 		task.wait(.5)
 		o3.TextColor3 = red
-
+		task.wait(.5)
 	end
 end)
 spawn(function() 
@@ -1413,3 +1483,5 @@ spawn(function()
 
 	end
 end)
+
+ScreenGui.ResetOnSpawn = false
